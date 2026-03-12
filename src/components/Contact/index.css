@@ -1,0 +1,27 @@
+
+.contact-heading {
+    color:black;
+    font-size:22px;
+    font-family:'Roboto';
+    font-style:normal;
+    font-weight:bold;
+    text-align:center;
+
+}
+
+.contact-paragraph {
+    color:black;
+    font-size:23px;
+    font-family:'Roboto';
+    font-style:normal;
+    font-weight:bold;
+    text-align:center;
+}
+
+.anil-photo {
+    height:300px;
+    width:300px;
+    border-radius:150px;
+    margin-left:460px;
+
+}

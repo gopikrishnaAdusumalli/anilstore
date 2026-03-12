@@ -1,0 +1,23 @@
+
+
+.heading {
+    color:black;
+    font-size:14px;
+    font-family:'Bree serif';
+    
+}
+
+.home-bg-container {
+    background-color:white;
+    height:100vh;
+    text-align:center;
+    background-size: cover;
+
+}
+
+.home-image-kavya-store-image {
+    height:60vh;
+    width:470px;
+    border-radius:20px;
+
+}

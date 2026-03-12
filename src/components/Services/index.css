@@ -1,0 +1,25 @@
+
+
+.service-heading {
+    color:black;
+    font-size:21px;
+    font-family:'Roboto';
+    font-style:normal;
+    font-weight:bold;
+
+}
+
+.services-image {
+    height:30vh;
+    width:400px;
+    margin:3px;
+
+}
+
+.services-image-1 {
+     height:30vh;
+    width:300px;
+    margin:3px;
+
+
+}
